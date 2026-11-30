@@ -1,5 +1,15 @@
 ﻿[
     {
+        "dia":  "2026-11-30",
+        "data":  "segunda-feira, 30/11/2026",
+        "resumo":  "18 notícias filtradas",
+        "manchetes":  [
+                          "LEI APROVADA PELA ALERJ INCENTIVA DOAÇÃO DE SANGUE POR JOVENS A PARTIR DE 16 ANOS",
+                          "MS: esquema de sonegação desafia Fisco em meio à alta do ICMS",
+                          "IPVA 2027 em SP: veja calendário, descontos e o que muda no pagamento"
+                      ]
+    },
+    {
         "dia":  "2026-11-29",
         "data":  "domingo, 29/11/2026",
         "resumo":  "15 decisões em 12 estados",
