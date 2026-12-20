@@ -1,5 +1,15 @@
 ﻿[
     {
+        "dia":  "2026-12-20",
+        "data":  "domingo, 20/12/2026",
+        "resumo":  "70 notícias filtradas",
+        "manchetes":  [
+                          "IPVA 2027: veja quais estados exigem pagamento antes da virada do ano",
+                          "Justiça do Amazonas pede explicações sobre aumento do IPVA em 2027",
+                          "IPVA 2027 no Paraná: veja quando pagar, como conseguir desconto e quem está isento"
+                      ]
+    },
+    {
         "dia":  "2026-12-19",
         "data":  "sábado, 19/12/2026",
         "resumo":  "22 decisões em 14 estados",
