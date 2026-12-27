@@ -1,5 +1,15 @@
 ﻿[
     {
+        "dia":  "2026-12-27",
+        "data":  "domingo, 27/12/2026",
+        "resumo":  "42 notícias filtradas",
+        "manchetes":  [
+                          "IPVA 2027 deve render quase R$ 1 bilhão na Baixada Santista em meio ao caos da Sabesp",
+                          "IPVA 2027 com desconto de até 26,21% pode ser pago em cota única até quarta-feira no RS",
+                          "IPVA 2027 deve render quase R$ 1 bilhão ao Governo de São Paulo na Baixada Santista; veja valores e prazos"
+                      ]
+    },
+    {
         "dia":  "2026-12-26",
         "data":  "sábado, 26/12/2026",
         "resumo":  "19 decisões em 15 estados",
