@@ -1,5 +1,15 @@
 ﻿[
     {
+        "dia":  "2026-12-31",
+        "data":  "quinta-feira, 31/12/2026",
+        "resumo":  "70 notícias filtradas",
+        "manchetes":  [
+                          "Governo de SP promulga Orçamento recorde de R$ 411,2 bilhões para 2027",
+                          "Governo de Minas descerra quadros com os retratos oficiais do governador e da primeira-dama do Estado",
+                          "Lei estadual restringe uso de fogos de artifício com estampido em Pernambuco"
+                      ]
+    },
+    {
         "dia":  "2026-12-30",
         "data":  "quarta-feira, 30/12/2026",
         "resumo":  "70 notícias filtradas",
